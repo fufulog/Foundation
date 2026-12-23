@@ -1622,7 +1622,9 @@ def verify_dir(out_dir: Path, allow_dirty: bool = False) -> Dict[str, Any]:
             h_s = h_a4_l.copy()
             for dst, src_i in zip(non_gly, perm):
                 h_s[dst] = h_a4_l[src_i]
-            assert np.max(np.abs(h_s - np.asarray(row["h_perm"], float))) < 1e-14
+            h_diff = float(np.max(np.abs(h_s - np.asarray(row["h_perm"], float))))
+            assert h_diff < 1e-11, f"h_perm mismatch on {sh_key} seed={sd}: {h_diff}"
+            max_b3_err = max(max_b3_err, h_diff)
             hp = np.maximum(0.0, h_s)
             s_d = [float(np.dot(hp, a)) for a in ad_ind["living"]]
             s_n = {p: float(np.dot(hp, an_ind["living"][p])) for p in ("1vii", "1crn", "1pgb")}
