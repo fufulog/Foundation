@@ -1,0 +1,585 @@
+{
+  "T_K": 310.0,
+  "by_arm": {
+    "frozen": {
+      "R_C_vdW_ang": 1.7317462221046576,
+      "cyclohexane_geometry": {
+        "A_vdW_A2": 148.74217979889323,
+        "H_vdW_A": 51.08010444158918,
+        "R_cyc_eq_ang": 3.0424251140786267,
+        "V_free_A3": 251.8525545119525,
+        "V_vdW_A3": 117.96367701527697,
+        "chi_vdW": 1,
+        "f_cov": 0.4683838813700761,
+        "stokes_closure_norm": 5.231448173541024e-14
+      },
+      "eos_primary": {
+        "I_self_disp_raw_kcal_A3": -812.0290235719141,
+        "I_self_raw_kcal_A3": -762.6701151663947,
+        "I_self_rep_raw_kcal_A3": 49.35890840551938,
+        "a_cyc_kcal_A3": 1689.7203612603987,
+        "alpha_CH2_eff_A3": 2.408166449714371,
+        "alpha_CH2_free_A3": 3.2608411882547017,
+        "cs_eos_residual": 1.7763568394002505e-14,
+        "dH_vap_kcal": 7.429644092178799,
+        "eos_rhs_dimensionless": 23.252108080548574,
+        "eps_oil": 1.9685460338290923,
+        "f_scale": 0.7385108046317621,
+        "gamma_oil_SPT_kcal_per_A2": 0.03402906427862109,
+        "gamma_oil_SPT_mN_per_m": 23.642372988857574,
+        "n_optical_oil": 1.403048835154747,
+        "phi_CM_oil": 0.24405563790186918,
+        "rho_CH2_A_inv3": 0.024194337459191376,
+        "rho_cyc_A_inv3": 0.004032389576531896,
+        "spt_c0_oil_kcal": 0.39773853397556175,
+        "spt_c1_oil_kcal_per_A": 0.04385370907329442,
+        "y_cyc_packing": 0.47567550160577804
+      },
+      "eos_unscaled_frel1": {
+        "I_self_disp_raw_kcal_A3": -812.0290235719141,
+        "I_self_raw_kcal_A3": -762.6701151663947,
+        "I_self_rep_raw_kcal_A3": 49.35890840551938,
+        "a_cyc_kcal_A3": 2288.010345499184,
+        "alpha_CH2_eff_A3": 3.2608411882547017,
+        "alpha_CH2_free_A3": 3.2608411882547017,
+        "cs_eos_residual": 3.907985046680551e-14,
+        "dH_vap_kcal": 11.048097361834447,
+        "eos_rhs_dimensionless": 31.48512917443718,
+        "eps_oil": 2.789764760519392,
+        "f_scale": 1.0,
+        "gamma_oil_SPT_kcal_per_A2": 0.05076972940080526,
+        "gamma_oil_SPT_mN_per_m": 35.27328489579747,
+        "n_optical_oil": 1.6702588902680302,
+        "phi_CM_oil": 0.3736644386529984,
+        "rho_CH2_A_inv3": 0.02735668760111254,
+        "rho_cyc_A_inv3": 0.0045594479335187565,
+        "spt_c0_oil_kcal": 0.47549402158282483,
+        "spt_c1_oil_kcal_per_A": 0.05625648458732993,
+        "y_cyc_packing": 0.5378492433975787
+      },
+      "f_rel_covalent_contraction": 0.7385108046317621,
+      "living_oil_clr": {
+        "K_bulk": 1.4742699694568588,
+        "K_surf": 0.0,
+        "Lambda_oil_kcal": 24.314951375406793,
+        "R_crit_oil_ang": 15.212125570393134,
+        "V_bulk": -0.04069736293246001,
+        "c_bulk": 0.8333333333333334,
+        "c_surf": 0.625,
+        "curved_interface_living_vs_frozen": [
+          {
+            "K_eq_living": 1.3393299989128402,
+            "R_SAS_ang": 3.5,
+            "c_local": 0.8060967329808707,
+            "dF_frozen_bulk_kcal": 0.3202217508413178,
+            "dF_living_kcal": 0.2946904789257086,
+            "f_block": 0.06536784084591046,
+            "living_lt_frozen": true
+          },
+          {
+            "K_eq_living": 1.0322700561041653,
+            "R_SAS_ang": 5.0,
+            "c_local": 0.7517677130866095,
+            "dF_frozen_bulk_kcal": 0.958970113224952,
+            "dF_living_kcal": 0.7288281232647187,
+            "f_block": 0.19575748859213732,
+            "living_lt_frozen": true
+          },
+          {
+            "K_eq_living": 0.7247574671141566,
+            "R_SAS_ang": 7.5,
+            "c_local": 0.7095118087244063,
+            "dF_frozen_bulk_kcal": 1.455774395078891,
+            "dF_living_kcal": 0.9230576735892746,
+            "f_block": 0.2971716590614249,
+            "living_lt_frozen": true
+          },
+          {
+            "K_eq_living": 0.3668610216941619,
+            "R_SAS_ang": 12.0,
+            "c_local": 0.677819880452754,
+            "dF_frozen_bulk_kcal": 1.8283776064693444,
+            "dF_living_kcal": 0.9850257721067226,
+            "f_block": 0.37323228691339055,
+            "living_lt_frozen": true
+          },
+          {
+            "K_eq_living": 0.0,
+            "R_SAS_ang": 16.0,
+            "c_local": 0.6646149103395654,
+            "dF_frozen_bulk_kcal": 1.9836289445487012,
+            "dF_living_kcal": 0.989554400810048,
+            "f_block": 0.4049242151850429,
+            "living_lt_frozen": true
+          }
+        ],
+        "dF_surf_oil_kcal": 0.989554400810048,
+        "ode_bulk_to_wall": {
+          "f_end": 2.7941826393273344e-05,
+          "k_end": 0.010502769981100642,
+          "k_start": 1.4742699694568588,
+          "max_step_dF": -5.884138201515349e-07
+        },
+        "ode_wall_exact_zero_control": {
+          "f_end": 0.0,
+          "k_end": 0.0,
+          "k_start": 0.0,
+          "max_step_dF": 0.0
+        },
+        "ode_wall_to_bulk": {
+          "f_end": -0.9895544008100534,
+          "k_end": 1.4742699472322107,
+          "k_start": 0.010502769981100642,
+          "max_step_dF": 1.3433698597964394e-14
+        },
+        "r_bulk": 6.0
+      },
+      "tt_oil_pair_force_balance": {
+        "C-C": {
+          "A_kcal": 27396.279846939942,
+          "C6_kcal_A6": 1083.3966385320089,
+          "E_disp_contact_kcal": -0.5890721828492828,
+          "E_rep_contact_kcal": 0.2875168549997244,
+          "R_contact_ang": 3.463492444209315,
+          "U_contact_kcal": -0.30155532784955835,
+          "U_prime_contact": -1.1102230246251565e-16,
+          "b_ang_inv": 3.3101375245365285,
+          "x_c": 11.464636305525993
+        },
+        "C-H": {
+          "A_kcal": 3552.831404780375,
+          "C6_kcal_A6": 299.09830561446665,
+          "E_disp_contact_kcal": -0.3086317903365097,
+          "E_rep_contact_kcal": 0.16288429087680037,
+          "R_contact_ang": 3.073162552376032,
+          "U_contact_kcal": -0.14574749945970936,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.2507930105536094,
+          "x_c": 9.990215345559095
+        },
+        "H-C": {
+          "A_kcal": 3552.831404780375,
+          "C6_kcal_A6": 299.09830561446665,
+          "E_disp_contact_kcal": -0.3086317903365097,
+          "E_rep_contact_kcal": 0.16288429087680037,
+          "R_contact_ang": 3.073162552376032,
+          "U_contact_kcal": -0.14574749945970936,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.2507930105536094,
+          "x_c": 9.990215345559095
+        },
+        "H-H": {
+          "A_kcal": 411.22176223790206,
+          "C6_kcal_A6": 82.66479608268455,
+          "E_disp_contact_kcal": -0.16267543561878656,
+          "E_rep_contact_kcal": 0.09182496847468204,
+          "R_contact_ang": 2.6828326605427493,
+          "U_contact_kcal": -0.07085046714410452,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.133629536687575,
+          "x_c": 8.407003667066869
+        },
+        "N-C": {
+          "A_kcal": 35020.56935607443,
+          "C6_kcal_A6": 828.7565806633902,
+          "E_disp_contact_kcal": -0.5541293587757729,
+          "E_rep_contact_kcal": 0.2654825815164951,
+          "R_contact_ang": 3.3520577435451826,
+          "U_contact_kcal": -0.28864677725927773,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.5172117584280795,
+          "x_c": 11.789896910527013
+        },
+        "N-H": {
+          "A_kcal": 4456.125476531205,
+          "C6_kcal_A6": 227.60222526611204,
+          "E_disp_contact_kcal": -0.298637356551889,
+          "E_rep_contact_kcal": 0.15548770646223567,
+          "R_contact_ang": 2.9617278517119,
+          "U_contact_kcal": -0.14314965008965333,
+          "U_prime_contact": 1.1102230246251565e-16,
+          "b_ang_inv": 3.4652824508819497,
+          "x_c": 10.263223548825545
+        },
+        "O-C": {
+          "A_kcal": 30207.777164042003,
+          "C6_kcal_A6": 684.6216676805577,
+          "E_disp_contact_kcal": -0.5207030043631639,
+          "E_rep_contact_kcal": 0.2507753821618641,
+          "R_contact_ang": 3.279328168284419,
+          "U_contact_kcal": -0.26992762220129973,
+          "U_prime_contact": -2.220446049250313e-16,
+          "b_ang_inv": 3.567514967740733,
+          "x_c": 11.699052324488466
+        },
+        "O-H": {
+          "A_kcal": 4069.726099179671,
+          "C6_kcal_A6": 187.33232031461787,
+          "E_disp_contact_kcal": -0.2845230030423118,
+          "E_rep_contact_kcal": 0.14847172216118043,
+          "R_contact_ang": 2.8889982764511357,
+          "U_contact_kcal": -0.1360512808811314,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.537105516468195,
+          "x_c": 10.218691740702418
+        },
+        "P-C": {
+          "A_kcal": 36926.34295368144,
+          "C6_kcal_A6": 1865.244191530591,
+          "E_disp_contact_kcal": -0.6212132675014655,
+          "E_rep_contact_kcal": 0.29873887231363105,
+          "R_contact_ang": 3.763702499462255,
+          "U_contact_kcal": -0.3224743951878345,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.115247791794715,
+          "x_c": 11.724865900422039
+        },
+        "P-H": {
+          "A_kcal": 5048.912299512409,
+          "C6_kcal_A6": 516.8063493718415,
+          "E_disp_contact_kcal": -0.312237276210385,
+          "E_rep_contact_kcal": 0.1618711519411869,
+          "R_contact_ang": 3.373372607628972,
+          "U_contact_kcal": -0.1503661242691981,
+          "U_prime_contact": -1.1102230246251565e-16,
+          "b_ang_inv": 3.067518455576495,
+          "x_c": 10.347882731438077
+        },
+        "S-C": {
+          "A_kcal": 50683.51388848825,
+          "C6_kcal_A6": 1769.0720653508308,
+          "E_disp_contact_kcal": -0.6649939949181564,
+          "E_rep_contact_kcal": 0.3149455669717491,
+          "R_contact_ang": 3.6932124533657915,
+          "U_contact_kcal": -0.3500484279464073,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.2461472435128758,
+          "x_c": 11.988711425200789
+        },
+        "S-H": {
+          "A_kcal": 7035.339765829587,
+          "C6_kcal_A6": 488.857780520426,
+          "E_disp_contact_kcal": -0.34029960245099095,
+          "E_rep_contact_kcal": 0.1740668300256111,
+          "R_contact_ang": 3.302882561532509,
+          "U_contact_kcal": -0.16623277242537984,
+          "U_prime_contact": 1.1102230246251565e-16,
+          "b_ang_inv": 3.211442441615181,
+          "x_c": 10.607017237776164
+        }
+      },
+      "two_solvent_immiscibility": {
+        "C6H12_in_oil_kcal": -5.9278737730910205,
+        "C6H12_in_water_kcal": 1.167832947034124,
+        "C6H12_oil_to_water_kcal": 7.095706720125144,
+        "H2O_in_oil_kcal": -0.8187872666911093,
+        "H2O_in_water_kcal": -5.4501336639644125,
+        "H2O_oil_to_water_kcal": -4.631346397273303
+      },
+      "water_monomer_geometry": {
+        "A_vdW_A2": 40.43658432051712,
+        "H_vdW_A": 23.187419158284193,
+        "V_free_A3": 35.7469561644586,
+        "V_vdW_A3": 22.671703610109898,
+        "chi_vdW": 1,
+        "f_cov": 0.6342275271160355,
+        "stokes_closure_norm": 2.6803645620609184e-15
+      }
+    },
+    "living": {
+      "R_C_vdW_ang": 1.7317462221061235,
+      "cyclohexane_geometry": {
+        "A_vdW_A2": 148.74217979884344,
+        "H_vdW_A": 51.080104441573965,
+        "R_cyc_eq_ang": 3.042425114078909,
+        "V_free_A3": 251.85255451229216,
+        "V_vdW_A3": 117.9636770153098,
+        "chi_vdW": 1,
+        "f_cov": 0.4683838813695747,
+        "stokes_closure_norm": 7.248999727482037e-14
+      },
+      "eos_primary": {
+        "I_self_disp_raw_kcal_A3": -812.0290235757395,
+        "I_self_raw_kcal_A3": -762.6701151705897,
+        "I_self_rep_raw_kcal_A3": 49.35890840514979,
+        "a_cyc_kcal_A3": 1689.720361267169,
+        "alpha_CH2_eff_A3": 2.4081664497203126,
+        "alpha_CH2_free_A3": 3.260841188267618,
+        "cs_eos_residual": 3.552713678800501e-15,
+        "dH_vap_kcal": 7.429644092216291,
+        "eos_rhs_dimensionless": 23.252108080635267,
+        "eps_oil": 1.9685460338341694,
+        "f_scale": 0.738510804630659,
+        "gamma_oil_SPT_kcal_per_A2": 0.03402906427879629,
+        "gamma_oil_SPT_mN_per_m": 23.642372988979297,
+        "n_optical_oil": 1.4030488351565562,
+        "phi_CM_oil": 0.24405563790283635,
+        "rho_CH2_A_inv3": 0.024194337459227565,
+        "rho_cyc_A_inv3": 0.004032389576537928,
+        "spt_c0_oil_kcal": 0.3977385339765532,
+        "spt_c1_oil_kcal_per_A": 0.04385370907343874,
+        "y_cyc_packing": 0.475675501606622
+      },
+      "eos_unscaled_frel1": {
+        "I_self_disp_raw_kcal_A3": -812.0290235757395,
+        "I_self_raw_kcal_A3": -762.6701151705897,
+        "I_self_rep_raw_kcal_A3": 49.35890840514979,
+        "a_cyc_kcal_A3": 2288.010345511769,
+        "alpha_CH2_eff_A3": 3.260841188267618,
+        "alpha_CH2_free_A3": 3.260841188267618,
+        "cs_eos_residual": 3.552713678800501e-14,
+        "dH_vap_kcal": 11.048097361907843,
+        "eos_rhs_dimensionless": 31.4851291746016,
+        "eps_oil": 2.7897647605350966,
+        "f_scale": 1.0,
+        "gamma_oil_SPT_kcal_per_A2": 0.05076972940112168,
+        "gamma_oil_SPT_mN_per_m": 35.27328489601731,
+        "n_optical_oil": 1.6702588902727316,
+        "phi_CM_oil": 0.3736644386550521,
+        "rho_CH2_A_inv3": 0.027356687601154533,
+        "rho_cyc_A_inv3": 0.004559447933525755,
+        "spt_c0_oil_kcal": 0.47549402158412474,
+        "spt_c1_oil_kcal_per_A": 0.05625648458754543,
+        "y_cyc_packing": 0.5378492433985539
+      },
+      "f_rel_covalent_contraction": 0.738510804630659,
+      "living_oil_clr": {
+        "K_bulk": 1.4742699694568588,
+        "K_surf": 0.0,
+        "Lambda_oil_kcal": 24.314951375536488,
+        "R_crit_oil_ang": 15.212125570394546,
+        "V_bulk": -0.04069736293246001,
+        "c_bulk": 0.8333333333333334,
+        "c_surf": 0.625,
+        "curved_interface_living_vs_frozen": [
+          {
+            "K_eq_living": 1.339329998912929,
+            "R_SAS_ang": 3.5,
+            "c_local": 0.8060967329808876,
+            "dF_frozen_bulk_kcal": 0.32022175084282745,
+            "dF_living_kcal": 0.29469047892711175,
+            "f_block": 0.0653678408458701,
+            "living_lt_frozen": true
+          },
+          {
+            "K_eq_living": 1.0322700561042386,
+            "R_SAS_ang": 5.0,
+            "c_local": 0.7517677130866213,
+            "dF_frozen_bulk_kcal": 0.9589701132299294,
+            "dF_living_kcal": 0.7288281232685354,
+            "f_block": 0.19575748859210906,
+            "living_lt_frozen": true
+          },
+          {
+            "K_eq_living": 0.7247574671142227,
+            "R_SAS_ang": 7.5,
+            "c_local": 0.7095118087244142,
+            "dF_frozen_bulk_kcal": 1.455774395086563,
+            "dF_living_kcal": 0.9230576735941711,
+            "f_block": 0.2971716590614061,
+            "living_lt_frozen": true
+          },
+          {
+            "K_eq_living": 0.3668610216942436,
+            "R_SAS_ang": 12.0,
+            "c_local": 0.6778198804527589,
+            "dF_frozen_bulk_kcal": 1.828377606479039,
+            "dF_living_kcal": 0.9850257721119751,
+            "f_block": 0.3732322869133788,
+            "living_lt_frozen": true
+          },
+          {
+            "K_eq_living": 0.0,
+            "R_SAS_ang": 16.0,
+            "c_local": 0.6646149103395692,
+            "dF_frozen_bulk_kcal": 1.9836289445592374,
+            "dF_living_kcal": 0.9895544008153263,
+            "f_block": 0.4049242151850341,
+            "living_lt_frozen": true
+          }
+        ],
+        "dF_surf_oil_kcal": 0.9895544008153263,
+        "ode_bulk_to_wall": {
+          "f_end": 2.7941826393422384e-05,
+          "k_end": 0.010502769981100642,
+          "k_start": 1.4742699694568588,
+          "max_step_dF": -5.884138201546723e-07
+        },
+        "ode_wall_exact_zero_control": {
+          "f_end": 0.0,
+          "k_end": 0.0,
+          "k_start": 0.0,
+          "max_step_dF": 0.0
+        },
+        "ode_wall_to_bulk": {
+          "f_end": -0.9895544008153316,
+          "k_end": 1.4742699472322107,
+          "k_start": 0.010502769981100642,
+          "max_step_dF": 1.354472090042691e-14
+        },
+        "r_bulk": 6.0
+      },
+      "tt_oil_pair_force_balance": {
+        "C-C": {
+          "A_kcal": 27396.279851595977,
+          "C6_kcal_A6": 1083.3966385419608,
+          "E_disp_contact_kcal": -0.5890721828552219,
+          "E_rep_contact_kcal": 0.2875168549998685,
+          "R_contact_ang": 3.463492444212247,
+          "U_contact_kcal": -0.3015553278553534,
+          "U_prime_contact": 1.1102230246251565e-16,
+          "b_ang_inv": 3.310137524582651,
+          "x_c": 11.464636305695443
+        },
+        "C-H": {
+          "A_kcal": 3552.831404850816,
+          "C6_kcal_A6": 299.0983056158942,
+          "E_disp_contact_kcal": -0.30863179033747584,
+          "E_rep_contact_kcal": 0.16288429087717085,
+          "R_contact_ang": 3.073162552377528,
+          "U_contact_kcal": -0.145747499460305,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.250793010557738,
+          "x_c": 9.990215345576647
+        },
+        "H-C": {
+          "A_kcal": 3552.831404850816,
+          "C6_kcal_A6": 299.0983056158942,
+          "E_disp_contact_kcal": -0.30863179033747584,
+          "E_rep_contact_kcal": 0.16288429087717085,
+          "R_contact_ang": 3.073162552377528,
+          "U_contact_kcal": -0.145747499460305,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.250793010557738,
+          "x_c": 9.990215345576647
+        },
+        "H-H": {
+          "A_kcal": 411.22176223754593,
+          "C6_kcal_A6": 82.66479608270613,
+          "E_disp_contact_kcal": -0.16267543561878556,
+          "E_rep_contact_kcal": 0.0918249684746844,
+          "R_contact_ang": 2.6828326605428092,
+          "U_contact_kcal": -0.07085046714410116,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.133629536687172,
+          "x_c": 8.407003667065977
+        },
+        "N-C": {
+          "A_kcal": 35020.56935606892,
+          "C6_kcal_A6": 828.7565806714975,
+          "E_disp_contact_kcal": -0.5541293587788216,
+          "E_rep_contact_kcal": 0.26548258151804777,
+          "R_contact_ang": 3.352057743547474,
+          "U_contact_kcal": -0.28864677726077387,
+          "U_prime_contact": 2.220446049250313e-16,
+          "b_ang_inv": 3.517211758423884,
+          "x_c": 11.789896910521007
+        },
+        "N-H": {
+          "A_kcal": 4456.125476639529,
+          "C6_kcal_A6": 227.60222526738875,
+          "E_disp_contact_kcal": -0.29863735655343177,
+          "E_rep_contact_kcal": 0.15548770646288052,
+          "R_contact_ang": 2.961727851712755,
+          "U_contact_kcal": -0.14314965009055125,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.4652824508877567,
+          "x_c": 10.263223548845707
+        },
+        "O-C": {
+          "A_kcal": 30207.77716705324,
+          "C6_kcal_A6": 684.6216676821638,
+          "E_disp_contact_kcal": -0.520703004367276,
+          "E_rep_contact_kcal": 0.2507753821624433,
+          "R_contact_ang": 3.279328168283048,
+          "U_contact_kcal": -0.2699276222048327,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.567514967771918,
+          "x_c": 11.69905232458584
+        },
+        "O-H": {
+          "A_kcal": 4069.7260993544364,
+          "C6_kcal_A6": 187.3323203142929,
+          "E_disp_contact_kcal": -0.2845230030441881,
+          "E_rep_contact_kcal": 0.148471722161874,
+          "R_contact_ang": 2.888998276448329,
+          "U_contact_kcal": -0.1360512808823141,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.5371055164848784,
+          "x_c": 10.21869174074069
+        },
+        "P-C": {
+          "A_kcal": 36926.343561190006,
+          "C6_kcal_A6": 1865.244192159952,
+          "E_disp_contact_kcal": -0.6212132677022091,
+          "E_rep_contact_kcal": 0.2987388721163728,
+          "R_contact_ang": 3.7637024998022164,
+          "U_contact_kcal": -0.3224743955858363,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.1152477960599674,
+          "x_c": 11.724865917534244
+        },
+        "P-H": {
+          "A_kcal": 5048.912332230459,
+          "C6_kcal_A6": 516.8063495457898,
+          "E_disp_contact_kcal": -0.3122372762554863,
+          "E_rep_contact_kcal": 0.1618711519094033,
+          "R_contact_ang": 3.3733726079674975,
+          "U_contact_kcal": -0.150366124346083,
+          "U_prime_contact": -5.551115123125783e-17,
+          "b_ang_inv": 3.0675184572478593,
+          "x_c": 10.347882738114645
+        },
+        "S-C": {
+          "A_kcal": 50683.514014985536,
+          "C6_kcal_A6": 1769.0720626684868,
+          "E_disp_contact_kcal": -0.6649939946597028,
+          "E_rep_contact_kcal": 0.3149455667931176,
+          "R_contact_ang": 3.6932124527223706,
+          "U_contact_kcal": -0.3500484278665852,
+          "U_prime_contact": -2.220446049250313e-16,
+          "b_ang_inv": 3.246147244907772,
+          "x_c": 11.988711428263798
+        },
+        "S-H": {
+          "A_kcal": 7035.33980964512,
+          "C6_kcal_A6": 488.8577797686773,
+          "E_disp_contact_kcal": -0.3402996024476565,
+          "E_rep_contact_kcal": 0.17406682996369197,
+          "R_contact_ang": 3.3028825608876513,
+          "U_contact_kcal": -0.16623277248396454,
+          "U_prime_contact": 0.0,
+          "b_ang_inv": 3.2114424442354874,
+          "x_c": 10.607017244359804
+        }
+      },
+      "two_solvent_immiscibility": {
+        "C6H12_in_oil_kcal": -5.927873773133945,
+        "C6H12_in_water_kcal": 1.1678329469321076,
+        "C6H12_oil_to_water_kcal": 7.095706720066053,
+        "H2O_in_oil_kcal": -0.8187872666923677,
+        "H2O_in_water_kcal": -5.450133664026146,
+        "H2O_oil_to_water_kcal": -4.631346397333779
+      },
+      "water_monomer_geometry": {
+        "A_vdW_A2": 40.43658432047332,
+        "H_vdW_A": 23.187419158274558,
+        "V_free_A3": 35.74695616437458,
+        "V_vdW_A3": 22.671703610066206,
+        "chi_vdW": 1,
+        "f_cov": 0.6342275271163039,
+        "stokes_closure_norm": 1.999588727406163e-15
+      }
+    }
+  },
+  "dH_vap_kcal": 7.429644092216291,
+  "eps_oil": 1.9685460338341694,
+  "f_rel_covalent_contraction": 0.738510804630659,
+  "gamma_CP_water_kcal_per_A2": 0.0963533483375491,
+  "gamma_oil_SPT_kcal_per_A2": 0.03402906427879629,
+  "gamma_oil_SPT_mN_per_m": 23.642372988979297,
+  "kBT_kcal": 0.6160333201786573,
+  "rho_CH2_A_inv3": 0.024194337459227565,
+  "schema": "rung31_stageA4_block1_oil_eos_v1_0",
+  "y_cyc_packing": 0.475675501606622
+}
