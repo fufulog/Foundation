@@ -1,0 +1,86 @@
+{
+  "analytical_sphere_benchmarks": {
+    "oil": {
+      "born_exact_kcal": -40.844738574700905,
+      "born_ief194_kcal": -41.07299621904752,
+      "born_ief386_rel_err": 0.004302039463082081,
+      "born_rel_err": 0.005588422213283419,
+      "eps": 1.9685460338341694,
+      "kirkwood_exact_kcal": -51.507489777719314,
+      "kirkwood_ief194_kcal": -51.60837800423701,
+      "kirkwood_rel_err": 0.0019587098294457724,
+      "min_eig_S": 0.03633950263356477,
+      "mu_max_raw": 0.5001206121690663,
+      "mu_min_raw": 0.006540599463785499,
+      "onsager_exact_kcal": -0.08142925736666896,
+      "onsager_ief194_kcal": -0.08176816540116374,
+      "onsager_rel_err": 0.0041619934339902805
+    },
+    "water": {
+      "born_exact_kcal": -81.86994405126269,
+      "born_ief194_kcal": -82.33373549230664,
+      "born_ief386_rel_err": 0.004341868583804075,
+      "born_rel_err": 0.005664978111546651,
+      "eps": 72.4407221189008,
+      "kirkwood_exact_kcal": -108.95513793147083,
+      "kirkwood_ief194_kcal": -109.23585125943532,
+      "kirkwood_rel_err": 0.0025764120287842776,
+      "min_eig_S": 0.03633950263356477,
+      "mu_max_raw": 0.5001206121690663,
+      "mu_min_raw": 0.006540599463785499,
+      "onsager_exact_kcal": -0.20327183823460793,
+      "onsager_ief194_kcal": -0.20413075888349458,
+      "onsager_rel_err": 0.004225477844576391
+    }
+  },
+  "by_arm": {
+    "frozen": {
+      "two_solvent_immiscibility_iefpcm": {
+        "C6H12_in_oil_kcal": -5.9278737730910205,
+        "C6H12_in_water_kcal": 1.167832947034124,
+        "C6H12_oil_to_water_kcal": 7.095706720125144,
+        "H2O_elec_oil_kcal": -0.35980458134871907,
+        "H2O_elec_water_kcal": -7.977928969851409,
+        "H2O_in_oil_kcal": -0.838123141091418,
+        "H2O_in_water_kcal": -6.5293155634786135,
+        "H2O_oil_to_water_kcal": -5.6911924223871955
+      }
+    },
+    "living": {
+      "two_solvent_immiscibility_iefpcm": {
+        "C6H12_in_oil_kcal": -5.927873773133945,
+        "C6H12_in_water_kcal": 1.1678329469321076,
+        "C6H12_oil_to_water_kcal": 7.095706720066053,
+        "H2O_elec_oil_kcal": -0.3598045813498577,
+        "H2O_elec_water_kcal": -7.977928969876193,
+        "H2O_in_oil_kcal": -0.8381231410929214,
+        "H2O_in_water_kcal": -6.529315563542088,
+        "H2O_oil_to_water_kcal": -5.691192422449166
+      }
+    }
+  },
+  "curved_clr_verification": {
+    "oil_all_living_lt_frozen": true,
+    "oil_n_radii": 5,
+    "oil_radii_ang": [
+      3.5,
+      5.0,
+      7.5,
+      12.0,
+      16.0
+    ],
+    "water_all_living_lt_frozen": true,
+    "water_n_radii": 5,
+    "water_radii_ang": [
+      3.5,
+      4.5,
+      6.0,
+      7.47,
+      10.0
+    ]
+  },
+  "eps_oil": 1.9685460338341694,
+  "eps_water": 72.4407221189008,
+  "gamma_CP_water_kcal_per_A2": 0.0963533483375491,
+  "schema": "rung31_stageA5_block1_iefpcm_solvents_v1_0"
+}
