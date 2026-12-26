@@ -1,0 +1,48 @@
+'SignedAmphipathicLivingTransfer.fBlock_eq_zero_of_le_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.fBlock_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.fBlock_lt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.fBlock_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.cLocal_gt_surf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.cLocal_lt_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.cLocal_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.cLocal_lcw_crossover_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.sphere_minkowski_rEff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.clrPotential_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.clrPotential_strictAnti_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.gammaCLR_nonneg_of_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.gammaLiving_lt_gammaFrozen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.gammaLiving_eq_planar_of_zero_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SignedAmphipathicLivingTransfer.gammaLiving_lt_planar_of_neg_v' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SignedAmphipathicLivingTransfer.waterCavWork_living_lt_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SignedAmphipathicLivingTransfer.hydrogenFold_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.perAtomDensity_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.orbitAvgDensity_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.orbitAvgDensity_relabel_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SignedAmphipathicLivingTransfer.signed_density_pos_neg_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SignedAmphipathicLivingTransfer.apolarEnergy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.apolarEnergy_le_unfolded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.signedEnergy_decomp_burial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.disulfidePair_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.disulfidePair_isometry_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SignedAmphipathicLivingTransfer.halfCystine_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAmphipathicLivingTransfer.css_intensive_density_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SignedAmphipathicLivingTransfer.withinResidue_amphipathic_gain' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SignedAmphipathicLivingTransfer.stageA7_foundation_conjunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
