@@ -1,4 +1,4 @@
-"""Rung 31 Stage A.5 (v1.0) — Zero-Parameter Symmetrized IEF-PCM Dielectric,
+"""Rung 31 Stage A.5 (v1.1.1) — Zero-Parameter Symmetrized IEF-PCM Dielectric,
 Peptide-Context Proline & All-Atom Core Burial Bridge.
 
 Addresses both honest gate failures from Stage A.4 with ZERO fitted parameters,
@@ -8,18 +8,19 @@ ZERO neural networks, ZERO new empirical lookup tables, and Lean 4 formal proofs
     Onsager l=1, and Kirkwood multipoles with unconditional G_elec <= 0), verified on
     analytical spheres at eps_oil and eps_w, pure 2-solvent immiscibility (H2O, C6H12),
     and living vs. frozen-bulk curved CliffordCLR across both water and oil.
-  - Block 2: Ab initio HF/6-31G(d,p) + ChElPG-Fibonacci ESP for N-acetylpyrrolidine
-    (Ac-Pyr) via locked Stage A LP096 C99 engine paired with sealed trans-NMA; exact
-    Minkowski/RSPT + TT-vdW + symmetrized IEF-PCM solvation across all 24 molecules
-    (22 Stage A species + NMA + Ac-Pyr) in both water and oil (living & frozen arms,
-    full E(3) check + 386-pt mesh refinement), peptide-context proline transfer
-    dG(Ac-Pyr) - dG(NMA) plus amine/amide ablations, and repeat RW1988 + 4-ion checks.
+  - Block 2: Ab initio HF/6-31G opt -> HF/6-31G(d,p) SP + ChElPG-Fibonacci ESP for
+    N-acetylpyrrolidine (Ac-Pyr, matching Stage A Block 4's exact amino-acid level) via
+    locked Stage A LP096 C99 engine paired with sealed trans-NMA; exact Minkowski/RSPT +
+    TT-vdW + symmetrized IEF-PCM solvation across all 24 molecules (22 Stage A species +
+    NMA + Ac-Pyr) in both water and oil (living & frozen arms, full E(3) check + 386-pt
+    mesh refinement), peptide-context proline transfer dG(Ac-Pyr) - dG(NMA) plus
+    amine/amide ablations, and repeat RW1988 + 4-ion checks.
   - Block 3A: Read-only repeat transfer on locked Phase 5 panel (1VII, 1CRN, 1PGB)
     across 14 named arms + 200-seed shuffled nulls at gamma_A5 and gamma_eff^A3.
   - Block 3B: Exact analytical all-atom self-referenced side-chain burial b_allatom in
     [0, 1] paired against single-sphere CB burial b_sphere on BOTH:
       (1) Hydration-disjoint 3-PDB geometry-intervention panel (1LE1, 1L2Y, 1FSD; 54 non-GLY),
-      (2) Strictly blind fresh 10-protein single-chain ligand-free monomeric globular
+      (2) Strictly blind fresh 10-protein single-coordinate-chain ligand-free globular
           PDB panel (1BTA, 1ENH, 1MJC, 1R69, 1RIS, 1SHG, 1TIT, 1UBQ, 2ABD, 2CI2; 698 non-GLY).
 """
 from __future__ import annotations
@@ -359,7 +360,8 @@ def build_ac_pyr() -> Dict[str, Any]:
 
 
 def run_ab_initio_ac_pyr(b1_stagea: Dict[str, Any]) -> Dict[str, Any]:
-    """Run exact locked Stage A LP096 HF/6-31G -> 6-31G(d,p) opt + ChElPG-Fibonacci ESP on Ac-Pyr."""
+    """Run exact locked Stage A Block 4 LP096 pipeline (HF/6-31G BFGS opt -> HF/6-31G(d,p) SP
+    + ChElPG-Fibonacci ESP) on Ac-Pyr, matching all 22 sealed amino-acid analogs."""
     assert lp96.c99_source_sha256() == LP96_C99_PIN, "LP096 C99 kernel SHA mismatch"
     spec = build_ac_pyr()
     Z = spec["Z"]
@@ -368,24 +370,24 @@ def run_ab_initio_ac_pyr(b1_stagea: Dict[str, Any]) -> Dict[str, Any]:
         lib = lp96.get_c99_lib(so_path)
         bse = lp96.load_bse_bases(BSE_PATH)
 
-        # Stage 1: 6-31G full BFGS optimization
-        xyz_631g, r_631g, st1, conv1 = ac.optimize_min_robust(
+        # Stage 1: HF/6-31G full BFGS optimization (identical to Stage A Block 4 amino acids)
+        print("[stageA5] Ac-Pyr: starting HF/6-31G BFGS optimization...", file=sys.stderr, flush=True)
+        xyz_opt, r_631g, st1, conv1 = ac.optimize_min_robust(
             lib, bse, spec["xyz_bohr"], Z, "6-31G",
             charge=0, mult=1, max_steps=160, gmax_tol=5e-5, grms_tol=2e-5,
         )
-        # Stage 2: 6-31G(d,p) BFGS polish matching sealed block3_peptide.json trans-NMA level
-        xyz_opt, r_opt, st2, conv2 = ac.optimize_min_robust(
-            lib, bse, xyz_631g, Z, "6-31G(d,p)",
-            charge=0, mult=1, max_steps=80, gmax_tol=5e-5, grms_tol=2e-5,
-        )
+        gmax_631g = float(np.max(np.abs(r_631g["grad"])))
+        print(f"[stageA5] Ac-Pyr: 6-31G opt done (steps={st1}, conv={conv1}, gmax={gmax_631g:.2e}); running 6-31G(d,p) SP+ESP...", file=sys.stderr, flush=True)
+
+        # Stage 2: HF/6-31G(d,p) single-point wavefunction + ChElPG-Fibonacci ESP (identical to Stage A Block 4)
         bas = lp96.build_basis(lib, bse, Z, "6-31G(d,p)")
-        r_pr = ac.solve_scf_robust(lib, xyz_opt, Z, bas, charge=0, mult=1, tol=1e-10, need_grad=True)
-        gmax_pr = float(np.max(np.abs(r_pr["grad"])))
+        r_pr = ac.solve_scf_robust(lib, xyz_opt, Z, bas, charge=0, mult=1, tol=1e-10, need_grad=False)
         q_low = ac.compute_lowdin_charges(Z, r_pr["D_low"], bas)
         q_esp, esp_rms, n_g = ac.compute_esp_charges(
             lib, xyz_opt, Z, bas, r_pr["Ptot"], q_low, 0, b1_stagea["arms"]["living"]
         )
         mp_esp = ac.compute_multipoles_and_e3_check(xyz_opt, Z, q_esp)
+        print(f"[stageA5] Ac-Pyr: 6-31G(d,p) SP+ESP done (scf_conv={r_pr['converged']}, err={r_pr['err']:.2e}).", file=sys.stderr, flush=True)
         return {
             "analog": "N-acetylpyrrolidine",
             "charge": 0,
@@ -393,15 +395,14 @@ def run_ab_initio_ac_pyr(b1_stagea: Dict[str, Any]) -> Dict[str, Any]:
             "xyz_ang": (xyz_opt * BOHR_TO_ANG).tolist(),
             "q_esp": q_esp.tolist(),
             "q_lowdin": q_low.tolist(),
+            "E_Ha_631G": float(r_631g["E"]),
             "E_Ha_631Gdp": float(r_pr["E"]),
             "scf_converged": bool(r_pr["converged"]),
             "scf_err_631Gdp": float(r_pr["err"]),
             "opt_steps_631G": int(st1),
             "opt_converged_631G": bool(conv1),
-            "opt_steps_631Gdp": int(st2),
-            "opt_converged_631Gdp": bool(conv2),
-            "gmax_631Gdp_au": gmax_pr,
-            "grad_631Gdp_au": np.asarray(r_pr["grad"], dtype=np.float64).tolist(),
+            "gmax_631G_au": gmax_631g,
+            "grad_631G_au": np.asarray(r_631g["grad"], dtype=np.float64).tolist(),
             "esp_rms_kcal": float(esp_rms),
             "esp_n_grid": int(n_g),
             "dipole_debye": float(mp_esp["dipole_debye"]),
@@ -1376,7 +1377,7 @@ def evaluate_gates(b1: Dict[str, Any], b2: Dict[str, Any], b3: Dict[str, Any]) -
         and dl2["max_mesh_194_vs_386_n14_kcal"] < 0.15
         and dl2["max_mesh_194_vs_386_all24_kcal"] < 0.50
         and qm["scf_converged"] and qm["scf_err_631Gdp"] < 1e-9
-        and qm["opt_converged_631Gdp"] and qm["gmax_631Gdp_au"] < 5e-5 and abs(qm["sum_q_esp"]) < 1e-12
+        and qm["opt_converged_631G"] and qm["gmax_631G_au"] < 5e-5 and abs(qm["sum_q_esp"]) < 1e-12
         and 0.0 < dl2["gamma_oil_to_water_A5_kcal_per_A2"] < float(b1["gamma_CP_water_kcal_per_A2"])
     )
 
@@ -1548,9 +1549,13 @@ def run_study(out_dir: Path, allow_dirty: bool = False) -> Dict[str, Any]:
     b1_stagea4 = json.loads((STAGEA4_DOC / "block1_oil_eos.json").read_text(encoding="utf-8"))
     b2_stagea4 = json.loads((STAGEA4_DOC / "block2_oil_water_aa.json").read_text(encoding="utf-8"))
 
+    print("[stageA5] Starting Block 1 (IEF-PCM spheres, 2-solvent, CLR)...", file=sys.stderr, flush=True)
     b1 = compute_block1_iefpcm_solvents(b1_stagea, b2_stagea, b1_stagea3, b1_stagea4)
+    print("[stageA5] Block 1 done. Starting Block 2 (Ac-Pyr + 24 species IEF-PCM)...", file=sys.stderr, flush=True)
     b2 = compute_block2_iefpcm_aa(b1_stagea, b3_stagea, b4_stagea, b1_stagea3, b1_stagea4, b2_stagea4)
+    print("[stageA5] Block 2 done. Starting Block 3 (repeat panel + 13 PDB all-atom burial)...", file=sys.stderr, flush=True)
     b3 = compute_block3_burial_and_transfer(b1_stagea, b4_stagea, b2_stagea2, b2_stagea3, b2_stagea4, b2)
+    print("[stageA5] Block 3 done. Writing sealed JSON + SHA-256 outputs...", file=sys.stderr, flush=True)
     gates = evaluate_gates(b1, b2, b3)
     summary = {
         "schema": "rung31_stageA5_summary_v1_0",

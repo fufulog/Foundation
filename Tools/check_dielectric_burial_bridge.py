@@ -17,7 +17,7 @@ outputs for Ac-Pyr and Phase 5 hydration_model.cpp breathing base/open/closed en
      symmetrized IEF-PCM in both water & oil, full E(3) + per-leg & net 386-pt mesh
      refinement on all 24 living molecules), exact Stage A.3/A.4 nonpolar regression anchors
      (< 1e-11), peptide-context PRO + amine/amide ablations, RW1988 metrics & sign flags,
-     4-ion separations, and Ac-Pyr QM receipts (gradient max recomputed from grad_631Gdp_au,
+     4-ion separations, and Ac-Pyr QM receipts (gradient max recomputed from grad_631G_au,
      SCF residual < 1e-9, charge neutrality, and optimized covalent bond-graph sanity).
   4. Block 3A: living & frozen native+decoy SASAs (147 x 2), full independent recomputation
      of ALL 75 x 2 x 3 breathing areas directly from perturbed backbones (bb0/bb_o/bb_c) +
@@ -1004,12 +1004,12 @@ def verify_dir(out_dir: Path, allow_dirty: bool = False) -> Dict[str, Any]:
 
     # --- Block 2 independent verification (all 24 species, living & frozen, E(3) + 386 mesh) ---
     qm = b2["ac_pyr_ab_initio"]
-    q_syms = list(qm["symbols"]); q_xyz = np.asarray(qm["xyz_ang"], float); q_grad = np.asarray(qm["grad_631Gdp_au"], float)
+    q_syms = list(qm["symbols"]); q_xyz = np.asarray(qm["xyz_ang"], float); q_grad = np.asarray(qm["grad_631G_au"], float)
     assert len(q_syms) == 19 and q_syms.count("C") == 6 and q_syms.count("H") == 11 and q_syms.count("N") == 1 and q_syms.count("O") == 1
     assert q_xyz.shape == (19, 3) and q_grad.shape == (19, 3)
     assert abs(float(np.sum(np.asarray(qm["q_esp"], float))) - float(qm["sum_q_esp"])) < 1e-14
     gmax_indep = float(np.max(np.abs(q_grad)))
-    assert abs(gmax_indep - float(qm["gmax_631Gdp_au"])) < 1e-14, f"Ac-Pyr gmax mismatch: {gmax_indep} vs {qm['gmax_631Gdp_au']}"
+    assert abs(gmax_indep - float(qm["gmax_631G_au"])) < 1e-14, f"Ac-Pyr gmax mismatch: {gmax_indep} vs {qm['gmax_631G_au']}"
     # Independent Ac-Pyr optimized covalent connectivity & clash sanity (19 atoms, 1 ring => 19 bonds)
     n_bonds_acpyr = 0
     for i in range(19):
@@ -1389,7 +1389,7 @@ def verify_dir(out_dir: Path, allow_dirty: bool = False) -> Dict[str, Any]:
         and max(l2["max_e3"]["dG_elec_water"], l2["max_e3"]["dG_elec_oil"]) < 1e-11
         and l2["max_m_n14"] < 0.15 and l2["max_m_all"] < 0.50
         and qm["scf_converged"] and float(qm["scf_err_631Gdp"]) < 1e-9
-        and qm["opt_converged_631Gdp"] and gmax_indep < 5e-5 and abs(float(np.sum(np.asarray(qm["q_esp"], float)))) < 1e-12
+        and qm["opt_converged_631G"] and gmax_indep < 5e-5 and abs(float(np.sum(np.asarray(qm["q_esp"], float)))) < 1e-12
         and 0.0 < l2["gamma"] < gamma_cp
     )
     g_e3 = bool(

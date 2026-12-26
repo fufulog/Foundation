@@ -1,7 +1,7 @@
 ---
 doc_id: foundation-dielectric-burial-bridge-protocol-001
-version: 1.1.0
-last_updated: 2026-12-23
+version: 1.1.1
+last_updated: 2026-12-25
 status: preregistered
 author: Antigravity
 contributors: []
@@ -17,11 +17,11 @@ related_docs: []
 domain: intelligence
 sub_domain: coherence_lattice
 keywords: [IEF-PCM, Neumann-Poincare, boundary-element, electrostatics, proline, N-acetylpyrrolidine, NMA, all-atom-burial, CliffordCLR, globular-proteins, stageA5]
-last_sync: 2026-12-23
-sync_notes: Pre-lock v1.1.0 revision incorporating all Round 1 Astra and Fable pre-run review fixes (E(3)-equivariant single-sphere charge-axis frame, exact water CLR top-level numeric verification, full 24-species & per-leg mesh convergence gate, Ac-Pyr SCF residual & gradient receipts, independent breathing coordinate area reconstruction, 7-scale Block 3B permutation nulls, and exact PDB assembly/REMARK 465/Lean-scope disclosures).
+last_sync: 2026-12-25
+sync_notes: Pre-unblinding v1.1.1 operational alignment matching Ac-Pyr's optimization level to Stage A Block 4's exact amino-acid level (HF/6-31G BFGS opt -> HF/6-31G(d,p) SP + ChElPG-Fibonacci ESP; zero data unblinded prior to update) plus Fable R2 P2 wording cleanups.
 ---
 
-# Rung 31 Stage A.5 — Zero-Parameter Symmetrized IEF-PCM Dielectric, Peptide-Context Proline & All-Atom Core Burial Protocol (v1.1.0)
+# Rung 31 Stage A.5 — Zero-Parameter Symmetrized IEF-PCM Dielectric, Peptide-Context Proline & All-Atom Core Burial Protocol (v1.1.1)
 
 ## 1. Objective & Physical Hypothesis
 
@@ -53,8 +53,8 @@ in Lean 4 (`Tools/DielectricBurialBridge.lean`) will:
    recovers exact Born ($l=0$), exact Onsager dipole ($l=1$), and exact Kirkwood multipole ($l$)
    response while guaranteeing $G_{\text{elec}}^{\text{IEF}} \le 0$ unconditionally for every molecule.
 2. **Place proline in its real peptide amide context without double-counting backbone atoms:**
-   Compute ab initio `HF/6-31G(d,p)` geometry & `ChElPG-Fibonacci ESP` charges for **N-acetylpyrrolidine**
-   (`Ac-Pyr`, `C₆H₁₁NO`, 19 atoms) using our locked Stage A `LP096` C99 quantum engine, paired with
+   Compute ab initio `HF/6-31G` geometry & `HF/6-31G(d,p)` `ChElPG-Fibonacci ESP` charges for **N-acetylpyrrolidine**
+   (`Ac-Pyr`, `C₆H₁₁NO`, 19 atoms) using our locked Stage A Block 4 `LP096` C99 quantum engine (identical level to all 22 sealed Stage A amino-acid analogs), paired with
    sealed Stage A **trans-N-methylacetamide** (`NMA`, `C₃H₇NO`, 12 atoms, `block3_peptide.json`),
    defining proline's exact peptide-context transfer energy:
    $$\Delta G_{\text{oil}\to\text{water}}^{\text{A5}}(\text{PRO})
@@ -186,10 +186,12 @@ Every run verifies exact SHA-256 digests on disk before computing anything:
 ### Block 2 — Exact IEF-PCM Oil→Water Transfer Across All 24 Species (22 Stage A + `NMA` + `Ac-Pyr`)
 1. **Ab Initio Peptide-Context Proline (`Ac-Pyr`):**
    Constructs idealized trans **N-acetylpyrrolidine** (`CH₃–C(=O)–N(CH₂)₄`, 19 atoms) and runs the
-   exact locked Stage A `LP096` quantum pipeline (`6-31G` BFGS opt → `6-31G(d,p)` BFGS polish
-   `gmax < 5e-5 Ha/bohr` → `6-31G(d,p)` SCF `tol = 1e-10` with canonical density rebuild residual
-   `scf_err < 1e-9` → `ChElPG-Fibonacci ESP` charges; full gradient vector and SCF residual stored
-   for independent verification), paired with sealed Stage A `trans-NMA` (`docs/audits/amino-chemistry/block3_peptide.json`).
+   exact locked Stage A Block 4 `LP096` quantum pipeline (`HF/6-31G` BFGS opt to `gmax < 5e-5 Ha/bohr`,
+   `grms < 2e-5 Ha/bohr` → `HF/6-31G(d,p)` single-point SCF `tol = 1e-10` with canonical density
+   rebuild residual `scf_err < 1e-9` → `ChElPG-Fibonacci ESP` charges; full `6-31G` gradient vector
+   and `6-31G(d,p)` SCF residual stored for independent verification — identical level of theory to
+   all 22 sealed Stage A amino-acid analogs in `block4_amino_acids.json`), paired with sealed Stage A
+   `trans-NMA` (`docs/audits/amino-chemistry/block3_peptide.json`).
 2. **Exact Solvation in Both Solvents (`living` and `frozen` arms):**
    For all 24 molecules (`22` sealed Stage A species + `NMA` + `Ac-Pyr`), combines:
    - Exact Minkowski + RSPT cavity work $W_{\text{cav}}^{\text{water}}$ (Stage A.3) & $W_{\text{cav}}^{\text{oil}}$ (Stage A.4),
@@ -211,7 +213,7 @@ Evaluates 14 named arms + 200-seed shuffled nulls (`seeds 3201..3400`) at BOTH $
 
 ### Block 3B — Direct All-Atom vs. Single-Sphere Burial (`1LE1, 1L2Y, 1FSD`) & Strictly Blind 10-Protein Globular Panel (`698` Non-GLY)
 For every non-GLY residue $r$ in every pinned PDB (Model 1, single chain, altloc `""/"A"`, all standard heavy atoms `C, N, O, S` with sealed Stage A living radii $R_{\text{vdW},a} + R_w$, excluding hydrogens and `OXT`):
-1. **Exact analytical all-atom self-referenced fractional burial** (zero empirical max-ASA lookup table, exact $E(3)$-invariant, proved $\in [0, 1]$ in Lean 4):
+1. **Exact analytical all-atom self-referenced fractional burial** (zero empirical max-ASA lookup table, exact $E(3)$-invariant, conditionally bounded in $[0, 1]$ per Lean 4 theorem `allAtomBurial_mem_Icc`):
    $$A_{\text{sc}}^{\text{folded}}(r) = \sum_{a \in \text{SC}(r)} (R_{\text{vdW},a} + R_w)^2\,\Omega_a^{\text{folded}}, \qquad
      A_{\text{sc}}^{\text{self}}(r) = \sum_{a \in \text{SC}(r)} (R_{\text{vdW},a} + R_w)^2\,\Omega_a^{\text{self}(r)},$$
    $$b_r^{\text{all-atom}} = 1 - \frac{A_{\text{sc}}^{\text{folded}}(r)}{A_{\text{sc}}^{\text{self}}(r)} \in [0, 1],$$
@@ -225,8 +227,8 @@ For every non-GLY residue $r$ in every pinned PDB (Model 1, single chain, altloc
 
 | Gate | Pass Condition |
 |---|---|
-| **E1** | Single-sphere IEF-PCM (`N_pts = 194`) reproduces exact Born, Onsager dipole, and 60-term Kirkwood eccentric ion within `< 2.0%` at BOTH `ε_oil` and `ε_w` (`min_eig_S > 0.01`, unclipped `μ ∈ [-0.55, +0.55]`); 2-solvent immiscibility with IEF-PCM satisfies `ΔG_o2w(H₂O) < -2.0`, `ΔG_o2w(C₆H₁₂) > +3.0 kcal/mol`, `ΔG_elec^oil(H₂O) ≤ 0`, `ΔG_elec^water(H₂O) ≤ ΔG_elec^oil(H₂O)`; living curved `CliffordCLR` strictly `<` frozen-bulk across all 5 water radii (`3.5..10.0 Å`) and all 5 oil radii (`3.5..16.0 Å`). |
-| **E2** | Across all **24** molecules (`22` sealed Stage A + `NMA` + `Ac-Pyr`, living arm): `dG_elec_water_IEF ≤ 0.0`, `dG_elec_oil_IEF ≤ 0.0`, `dG_elec_water_IEF ≤ dG_elec_oil_IEF + 1e-12`, `min_eig_S > 1e-4`, unclipped `μ ∈ [-0.60, +0.55]`, `χ_vdW == 1`, `stokes_closure_norm < 1e-12`, `W_cav > 0`, `dG_vdW < 0` in both solvents; full `E(3)` mixed error `< 1e-11` on `dG_elec_water_IEF` and `dG_elec_oil_IEF`; mesh refinement `194 vs 386` (taking `max(|ΔG_o2w diff|, |ΔG_elec_water diff|, |ΔG_elec_oil diff|)` to prevent leg cancellation) `< 0.15 kcal/mol` on all 14 RW1988 neutrals and `< 0.50 kcal/mol` across ALL **24** species (`22` sealed Stage A including `GLY, PRO, CSS, HIP, ASP, GLU, LYS, ARG` + `NMA` + `Ac-Pyr`); `Ac-Pyr` `6-31G(d,p)` opt & SCF converged + `scf_err < 1e-9` + `gmax < 5e-5` + `\|∑q_esp\| < 1e-12`; `0 < γ_oil→water^A5 < γ_CP`. |
+| **E1** | Single-sphere IEF-PCM (`N_pts = 194` Fibonacci for centered Born; `16 × 12 = 192` axisymmetric Gauss–Legendre aligned to charge axis for Onsager/Kirkwood) reproduces exact Born, Onsager dipole, and 60-term Kirkwood eccentric ion within `< 2.0%` at BOTH `ε_oil` and `ε_w` (`min_eig_S > 0.01`, unclipped `μ ∈ [-0.55, +0.55]`); 2-solvent immiscibility with IEF-PCM satisfies `ΔG_o2w(H₂O) < -2.0`, `ΔG_o2w(C₆H₁₂) > +3.0 kcal/mol`, `ΔG_elec^oil(H₂O) ≤ 0`, `ΔG_elec^water(H₂O) ≤ ΔG_elec^oil(H₂O)`; living curved `CliffordCLR` strictly `<` frozen-bulk across all 5 water radii (`3.5..10.0 Å`) and all 5 oil radii (`3.5..16.0 Å`). |
+| **E2** | Across all **24** molecules (`22` sealed Stage A + `NMA` + `Ac-Pyr`, living arm): `dG_elec_water_IEF ≤ 0.0`, `dG_elec_oil_IEF ≤ 0.0`, `dG_elec_water_IEF ≤ dG_elec_oil_IEF + 1e-12`, `min_eig_S > 1e-4`, unclipped `μ ∈ [-0.60, +0.55]`, `χ_vdW == 1`, `stokes_closure_norm < 1e-12`, `W_cav > 0`, `dG_vdW < 0` in both solvents; full `E(3)` mixed error `< 1e-11` on `dG_elec_water_IEF` and `dG_elec_oil_IEF`; mesh refinement `194 vs 386` (taking `max(|ΔG_o2w diff|, |ΔG_elec_water diff|, |ΔG_elec_oil diff|)` to prevent leg cancellation) `< 0.15 kcal/mol` on all 14 RW1988 neutrals and `< 0.50 kcal/mol` across ALL **24** species (`22` sealed Stage A including `GLY, PRO, CSS, HIP, ASP, GLU, LYS, ARG` + `NMA` + `Ac-Pyr`); `Ac-Pyr` `6-31G` opt converged (`gmax_631G < 5e-5`) + `6-31G(d,p)` SP SCF converged (`scf_err < 1e-9`) + `\|∑q_esp\| < 1e-12`; `0 < γ_oil→water^A5 < γ_CP`. |
 | **E3** | On RW1988 Table II col a (`N = 14`, repeat benchmark; asymptotic SciPy Spearman $p$): `ρ_s ≥ 0.88`, `p < 1e-3`, beats `\|ρ(SASA_tot)\|`, `MAE < 2.5 kcal/mol`, `\|mean(Pred − Exp)\| < 2.0 kcal/mol`, `8/8` hydrophobic neutrals `> 0` (`h_A5 > 0`), `5/5` strongly hydrophilic neutrals `< 0` (`h_A5 == 0.0`); all 4 physiological ions `< -20.0 kcal/mol` and `< min_neutral` (`h_A5 == 0.0`); peptide-context proline strictly less hydrophobic than `N-methylpyrrolidine` (`h_A5(PRO) < h_A4(PRO)`; same-solver `h_A5(PRO) < h_A5_pro_amine(PRO)` also recorded explicitly for causal attribution). |
 | **E4** | **E4a (Locked Repeat Panel `1VII, 1CRN, 1PGB`):** BOTH `replace_burial_living` (`h_A5` at `γ_A5`) and `h_A5_at_gamma_eff_A3` achieve `≥ 58/72` wins, `0/48` below native per target, integer superiority vs 200-seed shuffle mean, plus `ΔP_R(ext) > +0.5` and `P_R(ext) > P_R(cmp)` at `γ_eff^A3`. **E4b (3-PDB All-Atom Geometry Intervention `1LE1, 1L2Y, 1FSD`, 54 non-GLY):** `ρ(h_A5, b_allatom) > 0.35`, 200-seed AA-shuffle `p ≤ 0.05`, `ρ(h_A5, b_allatom) > ρ(h_A5, b_sphere)`, and positive correlation on all 3 folds (`1FSD > 0`, `1L2Y > 0`, `1LE1 > 0`). **E4c (Strictly Blind 10-Protein Globular Panel, 698 non-GLY):** pooled `ρ(h_A5, b_allatom) ≥ 0.45`, 200-seed AA-shuffle `p ≤ 0.01`, size-residualized partial `ρ_partial ≥ 0.35`, `ρ(h_A5, b_allatom) > ρ(h_A5, b_sphere)`, `ρ(h_A5, b_allatom) > ρ(h_A3, b_allatom)`, and `min_pdb ρ > 0.20` across all 10 proteins. Overall **E4 = `E4a ∧ E4b ∧ E4c`**. |
 | **E5** | `Tools/DielectricBurialBridge.lean` compiles with `-DwarningAsError=true` (`32/32` pure axiom lines, `0 sorryAx`); `Tools/test_dielectric_burial_bridge.py` 100% PASS (8/8 off-panel & blind-safe sealed-keypath tests, including rotated single-sphere Onsager/Kirkwood invariance and driver-vs-checker parity); standalone `Tools/check_dielectric_burial_bridge.py` independently verifies all 29 upstream pins, all manifested files on disk, Stage A/A.2/A.3/A.4 regression anchors (`< 1e-11`, including nonpolar `W_cav`/`dG_vdW` and 3-PDB `h_A4`), all Block 1–3B downstream quantities (recomputing all `75 × 2 × 3` breathing areas directly from perturbed backbones, all `7 × 200` Block 3B permutations, and verifying pinned-kernel `Ac-Pyr` gradient/connectivity/SCF-residual receipts & Phase 5 breathing energy components), and Gates E1–E4 at `< 1e-11`; clean locked Git commit + bit-exact sequential Run 1 vs Run 2 (`diff -qr` exit `0`). |
