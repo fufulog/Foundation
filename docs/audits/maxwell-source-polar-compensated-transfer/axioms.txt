@@ -1,0 +1,97 @@
+'MaxwellSourcePolarCompensatedTransfer.maxwellStressWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.maxwellStressWeight_scale_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.tesseraEnergy_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.tesseraEnergy_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.fieldShare_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.fieldShare_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.fieldShare_sum_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.fieldShare_scale_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.soluteSourceElec_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.soluteSourceElec_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.soluteSourceElec_zero_of_zero_field' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.areaWeightedMean_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.areaWeightedMean_pos_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.boltzmannConjugate_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.orbitSigmaArea_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.orbitMeanDeltaG_sum_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.cosineSwitch_eq_one_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.cosineSwitch_eq_zero_of_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.cosineSwitch_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.cosineSwitch_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.sCrit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.uCrit_cos_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.clrBondSat_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.clrBondSat_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.clrBondSat_eq_zero_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.clrBondSat_eq_one_at_bulk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.clrBondSat_living_ge_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.clrBondSat_living_gt_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.partnerUnion_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.partnerUnion_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.partnerUnion_eq_zero_of_all_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.partnerUnion_eq_one_of_exists_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.partnerUnion_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.partnerUnion_living_ge_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.compAtomEnergy_apolar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.compAtomEnergy_polar_uncomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.compAtomEnergy_polar_fullComp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.compAtomEnergy_exposed_eq_ref' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.compAtomEnergy_polar_foldDelta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.compAtomEnergy_polar_foldDelta_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.compAtomEnergy_antitone_I' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.compAtomEnergy_living_le_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MaxwellSourcePolarCompensatedTransfer.stageA8_foundation_conjunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
