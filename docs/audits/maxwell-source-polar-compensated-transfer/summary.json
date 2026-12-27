@@ -1,0 +1,103 @@
+{
+  "gates": {
+    "G1": true,
+    "G2": false,
+    "G3": false,
+    "G3a": false,
+    "G3b": false,
+    "G4": false,
+    "G4a": false,
+    "G4b": false,
+    "G4c": false,
+    "checks": {
+      "G1": {
+        "a7_block1_anchor_exact": true,
+        "compensation_identity_and_union_bounds_exact": true,
+        "hbond_bulk_exact_one": true,
+        "hbond_living_ge_frozen_all": true,
+        "hbond_living_gt_frozen_interior": true,
+        "hbond_pair_sweeps_monotone_and_zero_ge_dcrit": true,
+        "hbond_s_crit_exact": true,
+        "hbond_subcrit_exact_zero": true,
+        "rk4_s75_collapsed": true,
+        "rk4_s90_converged": true
+      },
+      "G2": {
+        "a7_molecular_anchor_exact": true,
+        "amphipathic_5of5": true,
+        "css_half_gt_cys": true,
+        "css_sg_pos_cys_sg_neg": true,
+        "e3_dG_invariant": false,
+        "e3_sigma_invariant": true,
+        "heavy_group_conservation": true,
+        "nonpos_group_elec_oil": true,
+        "nonpos_group_elec_water": true,
+        "orbit_dG_conservation": true,
+        "orbit_sigma_conservation": true,
+        "spillover_eliminated_vs_A7": true
+      },
+      "G3a": {
+        "a7_h1_anchor_exact": true,
+        "h1_beats_shuffle_mean": true,
+        "h1_living_vs_frozen_gap_contrast": true,
+        "h1_rescaled_breathing_ext_gain": true,
+        "h1_rescaled_breathing_ext_gt_cmp": true,
+        "h1_rescaled_shuffle_p_le_005": true,
+        "h1_rescaled_wins_ge_58": true,
+        "h1_rescaled_zero_below_native": true,
+        "h1_wins_ge_58": false,
+        "h1_zero_below_native": true
+      },
+      "G3b": {
+        "a7_h2_uncomp_anchor_exact": true,
+        "h2_beats_a7_uncomp": false,
+        "h2_beats_a8_uncomp": false,
+        "h2_beats_apolar_crowd_ctrl": false,
+        "h2_beats_same_polarity_ctrl": true,
+        "h2_beats_shuffle": false,
+        "h2_ge_frozen_hbond_ctrl": false,
+        "h2_wins_ge_55": false,
+        "h2_zero_below_native": false
+      },
+      "G4a": {
+        "a7_dG_depth_strat_p_le_001": true,
+        "a7_dG_partial_depth_ge_030": false,
+        "a7_dG_rho_ge_040": false,
+        "a7_sigma_beats_A7_tess": false,
+        "a7_sigma_depth_strat_p_le_001": true,
+        "a7_sigma_partial_depth_ge_030": false,
+        "a7_sigma_rho_ge_035": false
+      },
+      "G4b": {
+        "atom_dG_depth_strat_p_le_001": true,
+        "atom_dG_partial_depth_ge_030": false,
+        "atom_dG_rho_ge_040": false,
+        "atom_dG_unres_p_le_001": true,
+        "atom_sigma_beats_A7_tess": false,
+        "atom_sigma_depth_strat_p_le_001": true,
+        "atom_sigma_partial_depth_ge_030": false,
+        "atom_sigma_rho_ge_035": false,
+        "res_beats_clipped": true,
+        "res_beats_sphere_cry": true,
+        "res_beats_sphere_reb": true,
+        "res_beats_vapor_water": true,
+        "res_fidelity_ge_085_gt_sphere": true,
+        "res_min_pdb_ge_020": true,
+        "res_partial_size_ge_035": true,
+        "res_perm_p_le_001": true,
+        "res_rho_ge_045": true
+      },
+      "G4c": {
+        "buried_gt_exposed_9of10_pdbs": true,
+        "buried_gt_exposed_signflip_p_le_001": true,
+        "buried_living_gt_frozen_10of10_pdbs": true,
+        "pure_comp_gt_same_pol_9of10_pdbs": false,
+        "pure_comp_gt_same_pol_mean": true,
+        "pure_comp_gt_same_pol_signflip_p_le_001": true
+      }
+    }
+  },
+  "pre_run_bundle_sha256": "63fd04ab3a67738b089593205c9d676cba201c145cd22ca0c1a7517763770cc0",
+  "schema": "rung31_stageA8_summary_v1_0",
+  "source_sha256": "789f0abea4d0df8057c551d1d1a07bbbefd42b808f9f33d45682d07d5c61dac0"
+}
