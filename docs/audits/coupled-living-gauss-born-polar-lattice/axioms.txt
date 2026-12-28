@@ -1,0 +1,101 @@
+'CoupledLivingGaussBornPolarLattice.gaussBorn_denom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_linear_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_strictly_sublinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_antitone_kappa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.gaussBorn_antitone_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliSafeRadialSwitch_zero_of_clash' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliSafeRadialSwitch_one_on_plateau' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliSafeRadialSwitch_zero_of_far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliSafeRadialSwitch_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliSafeRadialSwitch_mono_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliSafeRadialSwitch_antitone_fall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.orbitalConeAlign_zero_of_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.orbitalConeAlign_one_of_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.orbitalConeAlign_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.orbitalConeAlign_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.directionalPairGate_mem_Icc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.directionalPairGate_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.alignedPauliCutoff_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.alignedPauliCutoff_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.alignedPauliCutoff_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.alignedPauliCutoff_antitone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.valenceFactor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.valenceFactor_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.valenceFactor_eq_one_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.valenceFactor_lt_one_of_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.valenceFactor_antitone_load' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.stoichDonorCap_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.stoichAcceptorCap_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.valenceSat_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.valenceSat_zero_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.valenceSat_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.cappedExchangeEnergy_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.cappedExchangeEnergy_le_desolv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.cappedExchangeEnergy_antitone_exch' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.clrBondSat_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.clrBondSat_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.clrBondSat_living_ge_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.coupledEdgeStrength_living_ge_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliOnset_mem_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliOnset_zero_of_clash' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliOnset_pos_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoupledLivingGaussBornPolarLattice.pauliSafeRadialSwitch_eq_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.coupledEdgeStrength_pauli_living_ge_frozen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CoupledLivingGaussBornPolarLattice.stageB1_foundation_conjunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,127 @@
+{
+  "panel_name": "pdb_stageB1_blind10_xray_v1",
+  "selection_criteria": "X-RAY DIFFRACTION <= 1.15 A, AUTHOR DETERMINED BIOLOGICAL UNIT: MONOMERIC, 0 non-water ligands, 0 missing heavy atoms, 0 chain breaks, 55..150 aa, 0.85 <= Rg_ratio <= 1.15, 10 distinct canonical folds, symmetric difflib < 0.33 intra-panel and vs all 47 prior PDBs",
+  "max_intra_panel_difflib": 0.2981,
+  "entries": [
+    {
+      "pdb_id": "1tqg",
+      "file": "pdb_00001tqg.pdb.gz",
+      "sha256": "151d1fe06d0629f6949bf1b0fb7ad3f19c4556395ef79acda93ff5c4263dd9a4",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 0.98,
+      "n_res": 105,
+      "n_non_gly": 99,
+      "header": "TRANSFERASE",
+      "title": "CHEA PHOSPHOTRANSFERASE DOMAIN FROM THERMOTOGA MARITIMA"
+    },
+    {
+      "pdb_id": "1ucs",
+      "file": "pdb_00001ucs.pdb.gz",
+      "sha256": "aa3d16de1949bf2f5554f3fb230348d8886368acd8454e2de6540db6f92f1790",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 0.62,
+      "n_res": 64,
+      "n_non_gly": 61,
+      "header": "ANTIFREEZE PROTEIN",
+      "title": "TYPE III ANTIFREEZE PROTEIN RD1 FROM AN ANTARCTIC EEL POUT"
+    },
+    {
+      "pdb_id": "1zlb",
+      "file": "pdb_00001zlb.pdb.gz",
+      "sha256": "dc464c92ed02a73b3e041d544722fb8a962aaa74b2d7685558d5419217556402",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 0.97,
+      "n_res": 122,
+      "n_non_gly": 108,
+      "header": "HYDROLASE",
+      "title": "CRYSTAL STRUCTURE OF CATALYTICALLY-ACTIVE PHOSPHOLIPASE A2 IN THE ABSENCE OF CALCIUM"
+    },
+    {
+      "pdb_id": "2pnd",
+      "file": "pdb_00002pnd.pdb.gz",
+      "sha256": "5c3c38f6bf566a2d91341270f222c6a0a4f9e9f746add72c7dcdc45134b10ac0",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 1.0,
+      "n_res": 119,
+      "n_non_gly": 110,
+      "header": "IMMUNE SYSTEM",
+      "title": "STRUCTURE OR MURINE CRIG"
+    },
+    {
+      "pdb_id": "2ppn",
+      "file": "pdb_00002ppn.pdb.gz",
+      "sha256": "72b5032a083ace5320f673c2f78cfcc31db5675673644bcef3df55704c3ccb4e",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 0.92,
+      "n_res": 107,
+      "n_non_gly": 94,
+      "header": "ISOMERASE",
+      "title": "CRYSTAL STRUCTURE OF FKBP12"
+    },
+    {
+      "pdb_id": "3zsl",
+      "file": "pdb_00003zsl.pdb.gz",
+      "sha256": "45352e8dc9ca92ea722d9cc94542f5b42af4bf8d0d7e787a0c5cdf20aa494f9f",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 1.08,
+      "n_res": 138,
+      "n_non_gly": 130,
+      "header": "SUGAR BINDING PROTEIN",
+      "title": "CRYSTAL STRUCTURE OF APO HUMAN GALECTIN-3 CRD AT 1.08 ANGSTROM RESOLUTION, AT CRYOGENIC TEMPERATURE"
+    },
+    {
+      "pdb_id": "5d14",
+      "file": "pdb_00005d14.pdb.gz",
+      "sha256": "ea5b5c462c4d8e71ad28b77f820babc5ea26e63930a229f5423b0bcc4634703a",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 1.0,
+      "n_res": 70,
+      "n_non_gly": 68,
+      "header": "IMMUNE SYSTEM",
+      "title": "THE ATOMIC RESOLUTION CRYSTAL STRUCTURE OF HUMAN IL-8"
+    },
+    {
+      "pdb_id": "6exx",
+      "file": "pdb_00006exx.pdb.gz",
+      "sha256": "96fc7c03f6914a5b87ea6e7986eac990e90914528007e8db25539655cb9b97f1",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 1.1,
+      "n_res": 79,
+      "n_non_gly": 75,
+      "header": "RNA BINDING PROTEIN",
+      "title": "CRYSTAL STRUCTURE OF PES4 RRM4"
+    },
+    {
+      "pdb_id": "8ere",
+      "file": "pdb_00008ere.pdb.gz",
+      "sha256": "5d832b49c06d775aebd7b0fa9fd81f522956bca8427916aa84f444ebd396d080",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 0.87,
+      "n_res": 127,
+      "n_non_gly": 120,
+      "header": "VIRAL PROTEIN",
+      "title": "HTLV-1 CAPSID PROTEIN N-TERMINAL DOMAIN TRICLINIC CRYSTAL FORM"
+    },
+    {
+      "pdb_id": "9v62",
+      "file": "pdb_00009v62.pdb.gz",
+      "sha256": "b43e6f58a9afc4f770a79a18c2bde52a8196759a17560cf688f5d5e68841a63a",
+      "chain": "A",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_ang": 1.06,
+      "n_res": 106,
+      "n_non_gly": 97,
+      "header": "METAL BINDING PROTEIN",
+      "title": "CRYOGENIC TEMPRATURE CRYSTAL STRUCTURE OF ESCHERICHIA COLI CYAY"
+    }
+  ]
+}
