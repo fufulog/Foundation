@@ -1,0 +1,61 @@
+{
+  "gates": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": false,
+    "G4a": false,
+    "G4b": true,
+    "G4c": false,
+    "G4d": true,
+    "G5_driver_provisional": true,
+    "checks": {
+      "G1": {
+        "angular_qm_zero_param_mae_lt_006": true,
+        "gauss_born_exact": true,
+        "pauli_clash_209_zero_and_short_hbond_active": true,
+        "rk4_ode_living_converged_and_subcrit_collapsed": true,
+        "valence_cluster_stoich_and_living_gt_frozen": true
+      },
+      "G2": {
+        "e3_refl_invariant_sigma_and_dG": true,
+        "orbit_conservation_exact": true,
+        "stageA8_maxstress_tess_anchor_exact": true,
+        "strict_sign_separation_all_atoms": true
+      },
+      "G3": {
+        "h2_born_cap_hb_wins_ge_56_and_zero_below_nat": true,
+        "h2_born_occl_wins_ge_56_and_zero_below_nat": true,
+        "h2_living_beats_shuffle_and_ge_frozen": true,
+        "h2_polar_coupled_pack_ge_54_and_zero_below_nat": true
+      },
+      "G4a": {
+        "crystal_dG_rho_ge_042_and_beats_a7": false,
+        "rebuilt_dG_rho_ge_040_and_beats_a7": false,
+        "within_res_amphipathic_5of5": false
+      },
+      "G4b": {
+        "buried_gt_exposed_9of10_and_p_le_001": true,
+        "pure_acceptors_gt_same_pol_9of10_and_p_le_001": true,
+        "pure_donors_gt_same_pol_9of10_and_p_le_001": true
+      },
+      "G4c": {
+        "buried_polar_and_ionic_rescued_10of10": true,
+        "crystal_rmsd_improved_8of10_and_sasa_ge_090": false,
+        "polar_pack_living_gt_frozen_common_ruler_8of10": false
+      },
+      "G4d": {
+        "capped_exch_reported_and_beats_threads_9of10": true,
+        "native_beats_threads_10of10_and_mean_z_le_m15": true,
+        "native_stabilizing_sign_9of10": true
+      },
+      "G5_driver_provisional": {
+        "git_tree_clean": true,
+        "lean_axioms_51_zero_sorry": true
+      }
+    }
+  },
+  "pre_run_bundle_sha256": "482fa40762187efc7ed3429b20ae196a0485fa7e205a2092937bc08d5c9a8a64",
+  "schema": "rung31_stageB1_summary_v1_1",
+  "source_sha256": "d883599d10bc764cde5534902602b878dd16dd621336376ce7eba133bdf976ed"
+}
