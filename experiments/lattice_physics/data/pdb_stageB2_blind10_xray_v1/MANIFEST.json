@@ -1,0 +1,131 @@
+{
+  "entries": [
+    {
+      "chain": "A",
+      "filename": "pdb_00001lwb.pdb.gz",
+      "max_difflib_intra_at_selection": 0.2069,
+      "max_difflib_vs_prior": 0.3004,
+      "n_non_gly": 116,
+      "n_res": 122,
+      "pdb_id": "1lwb",
+      "resolution_ang": 1.05,
+      "sha256": "235d4aaf2fe11e2f2dd090b5920fcc825f4ab98ef5d21ec845a565d0f1452e97",
+      "title": "CRYSTAL STRUCTURE OF PROKARYOTIC PHOSPHOLIPASE A2 AT ATOMIC RESOLUTION"
+    },
+    {
+      "chain": "A",
+      "filename": "pdb_00001y0m.pdb.gz",
+      "max_difflib_intra_at_selection": 0.2275,
+      "max_difflib_vs_prior": 0.3231,
+      "n_non_gly": 56,
+      "n_res": 61,
+      "pdb_id": "1y0m",
+      "resolution_ang": 1.2,
+      "sha256": "357fe9293d33e4222a93a7f00e7e9da36388b85aecebe7b0d8090e6cd7cbdca2",
+      "title": "CRYSTAL STRUCTURE OF OF THE SH3 DOMAIN OF PHOSPHOLIPASE C GAMMA-1"
+    },
+    {
+      "chain": "A",
+      "filename": "pdb_00001zvg.pdb.gz",
+      "max_difflib_intra_at_selection": 0.252,
+      "max_difflib_vs_prior": 0.2945,
+      "n_non_gly": 60,
+      "n_res": 66,
+      "pdb_id": "1zvg",
+      "resolution_ang": 1.2,
+      "sha256": "7c805cec407906ee67f36138616068b0a1a529c73a6cea65e6dd5bd71d2a3c96",
+      "title": "CRYSTAL STRUCTURE OF MUTANT K8DP9S OF SCORPION ALPHA-LIKE NEUROTOXIN BMK M1 FROM BUTHUS MARTENSII KARSCH"
+    },
+    {
+      "chain": "A",
+      "filename": "pdb_00002cg7.pdb.gz",
+      "max_difflib_intra_at_selection": 0.2447,
+      "max_difflib_vs_prior": 0.2955,
+      "n_non_gly": 77,
+      "n_res": 90,
+      "pdb_id": "2cg7",
+      "resolution_ang": 1.2,
+      "sha256": "cefa8b28b061138931859f0085ac6ca2849d828a282a13d68c9d03106b140a85",
+      "title": "SECOND AND THIRD FIBRONECTIN TYPE I MODULE PAIR (CRYSTAL FORM II)."
+    },
+    {
+      "chain": "P",
+      "filename": "pdb_00002frg.pdb.gz",
+      "max_difflib_intra_at_selection": 0.1961,
+      "max_difflib_vs_prior": 0.2872,
+      "n_non_gly": 95,
+      "n_res": 106,
+      "pdb_id": "2frg",
+      "resolution_ang": 1.19,
+      "sha256": "9cde921593555d8f56248f982d110ba59cb54cdff309bc4e854e092cbb3b81e3",
+      "title": "STRUCTURE OF THE IMMUNOGLOBULIN-LIKE DOMAIN OF HUMAN TLT-1"
+    },
+    {
+      "chain": "A",
+      "filename": "pdb_00002pne.pdb.gz",
+      "max_difflib_intra_at_selection": 0.0,
+      "max_difflib_vs_prior": 0.2429,
+      "n_non_gly": 44,
+      "n_res": 81,
+      "pdb_id": "2pne",
+      "resolution_ang": 0.98,
+      "sha256": "6699d6c4cd2d85fd8c97eca9a3638332bc3cd92ab5c57140573ade3dbfa95947",
+      "title": "CRYSTAL STRUCTURE OF THE SNOW FLEA ANTIFREEZE PROTEIN"
+    },
+    {
+      "chain": "A",
+      "filename": "pdb_00003s0a.pdb.gz",
+      "max_difflib_intra_at_selection": 0.2396,
+      "max_difflib_vs_prior": 0.271,
+      "n_non_gly": 116,
+      "n_res": 119,
+      "pdb_id": "3s0a",
+      "resolution_ang": 1.15,
+      "sha256": "b17adffefd9c7640c8b40e5c4fd4f11eb7d181b430ca17863278a54deb7b6cf8",
+      "title": "APIS MELLIFERA OBP14, NATIVE APO-PROTEIN"
+    },
+    {
+      "chain": "A",
+      "filename": "pdb_00005ilu.pdb.gz",
+      "max_difflib_intra_at_selection": 0.2022,
+      "max_difflib_vs_prior": 0.2874,
+      "n_non_gly": 92,
+      "n_res": 97,
+      "pdb_id": "5ilu",
+      "resolution_ang": 1.1,
+      "sha256": "e6a1038ca9c4a17738b84a65465d141fd311fd8d75a1812bd8c5af01c1c43ffc",
+      "title": "AUTOINHIBITED ETV4"
+    },
+    {
+      "chain": "A",
+      "filename": "pdb_00006dga.pdb.gz",
+      "max_difflib_intra_at_selection": 0.2243,
+      "max_difflib_vs_prior": 0.2873,
+      "n_non_gly": 91,
+      "n_res": 95,
+      "pdb_id": "6dga",
+      "resolution_ang": 1.19,
+      "sha256": "1e4713d7af5b2dbd5b0679842925a1e89beb60cc4626fbe099212a85b66ec5ad",
+      "title": "CRONOBACTER TURICENSIS RPFR QUORUM-SENSING RECEPTOR RPFF INTERACTION DOMAIN"
+    },
+    {
+      "chain": "A",
+      "filename": "pdb_00006elm.pdb.gz",
+      "max_difflib_intra_at_selection": 0.2359,
+      "max_difflib_vs_prior": 0.3037,
+      "n_non_gly": 93,
+      "n_res": 98,
+      "pdb_id": "6elm",
+      "resolution_ang": 1.14,
+      "sha256": "53c3a2259760e41cca098a71739a0677573e1d73aa5e7ceabe209c441586ad77",
+      "title": "CRYSTAL STRUCTURE OF THE HUMAN WNK2 CCT1 DOMAIN"
+    }
+  ],
+  "max_difflib_intra_panel": 0.2642,
+  "max_difflib_vs_all_prior": 0.3231,
+  "n_pdbs": 10,
+  "panel_name": "pdb_stageB2_blind10_xray_v1",
+  "selection_rule": "First 10 unseen RCSB high-resolution (<= 1.40 A) single-chain author-declared monomeric zero-non-water-ligand X-ray crystal structures (60-160 res, 0 missing heavy atoms, 0 chain breaks, exact SEQRES match, <0.35 difflib vs all 57 prior PDBs + Phase 5 and intra-panel).",
+  "total_non_gly": 840,
+  "total_res": 935
+}
