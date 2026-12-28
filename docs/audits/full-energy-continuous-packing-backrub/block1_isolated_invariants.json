@@ -1,0 +1,25 @@
+{
+  "backrub_so3_invariants": {
+    "hinge_max_err_ang": 0.0,
+    "internal_bond_angle_cos_max_err": 7.216449660063518e-16,
+    "internal_bond_dist_max_err_ang": 1.3322676295501878e-15,
+    "roundtrip_max_err_ang": 8.881784197001252e-16
+  },
+  "fast_exact_clr": {
+    "max_err_frozen": 0.0,
+    "max_err_living": 1.0907941216942163e-14,
+    "n_test_points": 200
+  },
+  "geodesic_and_packer_invariance": {
+    "n_geodesic_vertices": 162,
+    "packer_se3_chi_exact_match": true,
+    "packer_se3_max_coord_err_ang": 1.9857293961532692e-13,
+    "z_reflection_max_err": 0.0
+  },
+  "schema": "rung31_stageB2_block1_v1_1",
+  "surface_overforgiveness_check": {
+    "born_cap_hb_b0_ehb_kcal": 0.0,
+    "born_occl_b0_iv1_kcal": 0.0,
+    "stageB1_uncapped_b0_h1_kcal": -4.440424975298351
+  }
+}

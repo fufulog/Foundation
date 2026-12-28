@@ -1,0 +1,53 @@
+{
+  "gates": {
+    "G1": true,
+    "G2": false,
+    "G3": false,
+    "G3a": false,
+    "G3b": false,
+    "G3c": true,
+    "G4": true,
+    "G5_driver_provisional": true,
+    "checks": {
+      "G1": {
+        "backrub_rigid_invariants_exact": true,
+        "fast_clr_exact_lt_1e13": true,
+        "packer_se3_and_geodesic_refl_exact": true,
+        "zero_surface_overforgiveness_verified": true
+      },
+      "G2": {
+        "oracle_3k_clash_wall_gt_5x_crystal": true,
+        "stageB1_born_occl_beats_lin_comp_9of10": true,
+        "stageB1_rmsd_rescued_vs_clash3k_and_b1": false
+      },
+      "G3a": {
+        "born_occl_cont_beats_b1_uncapped_8of10": false,
+        "born_occl_cont_beats_clash_3k_9of10": false,
+        "born_occl_cont_beats_lin_comp_cont_9of10": false
+      },
+      "G3b": {
+        "born_occl_cont_beats_born_unc_cont_8of10": true,
+        "buried_polar_and_ionic_rescued_vs_clash_cont_9of10": true,
+        "living_gt_frozen_common_ruler_8of10": false
+      },
+      "G3c": {
+        "crystal_buried_gt_exposed_9of10": true,
+        "crystal_pure_acceptors_gt_same_pol_9of10": true,
+        "crystal_pure_donors_gt_same_pol_9of10": true
+      },
+      "G4": {
+        "living_backrub_beats_clash_only_8of10": true,
+        "native_bb_stable_drift_lt_020A": true,
+        "perturbed_bb_ca_recovered_9of10": true
+      },
+      "G5_driver_provisional": {
+        "git_tree_clean": true,
+        "lean_axioms_36_zero_sorry": true,
+        "living_fp_residuals_lt_1e11": true
+      }
+    }
+  },
+  "pre_run_bundle_sha256": "9d84ab75f1b5a45f518b0a55490bfdfe55968e03638d2c3ec2e39abc2239ed33",
+  "schema": "rung31_stageB2_summary_v1_1",
+  "source_sha256": "18666e0ebec60274fe6a1836e6b26cf440d041c432d1e287ae1d16626d8dc9d1"
+}
