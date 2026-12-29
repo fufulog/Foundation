@@ -1,0 +1,78 @@
+{
+  "G1_pass": true,
+  "checks": {
+    "convex_dual_kkt_and_monotone_psi": true,
+    "disulfide_matching_nonvacuous_and_se3_exact": true,
+    "interfacial_water_living_lt_frozen_exact": true,
+    "maxwell_interface_coulomb_identity_exact": true,
+    "nonpolar_born_wall_vs_local_patch_exact": true
+  },
+  "interfacial_water_scales": {
+    "K_bulk": 1.4742699694568588,
+    "Lambda_w_CP_kcal": 21.141721888595953,
+    "V_bulk": -0.04069736293246001,
+    "V_frozen_surf": 0.06003830875241867,
+    "c_bulk": 0.8333333333333334,
+    "c_surf": 0.625,
+    "dF_surf_frozen_alg_kcal": 2.1297255550226146,
+    "dF_surf_frozen_kcal": 2.129725555022615,
+    "dF_surf_living_kcal": 0.8604123287173234,
+    "frozen_to_living_ratio": 2.4752383060311853,
+    "r_bulk": 6.0,
+    "two_dF_surf_frozen_kcal": 4.25945111004523,
+    "two_dF_surf_living_kcal": 1.7208246574346469
+  },
+  "maxwell_interface_coulomb": {
+    "eps_int": 37.20463407636748,
+    "eps_o": 1.9685460338341694,
+    "eps_w": 72.4407221189008,
+    "method_of_images_err": 0.0,
+    "u_like_2p8A_kcal": 1.5938092949772777,
+    "u_salt_2p8A_kcal": -1.5938092949772777
+  },
+  "phe_nonpolar_born_wall": {
+    "born_slope_at_1": 13.330456052807511,
+    "e_born_09": -0.5056875635798201,
+    "e_born_1": -0.26502467910137867,
+    "e_el_kcal": 0.37977158021290885,
+    "e_lin_09": -0.2385222111912408,
+    "e_lin_1": -0.26502467910137867,
+    "e_np_kcal": 0.6447962593142875,
+    "kappa": 36.79909988074132
+  },
+  "schema": "rung31_stageB3_block1_isolated_physics_v1_1",
+  "stiff_cluster_fp_residuals": {
+    "comp_frozen": 3.955724636739433e-13,
+    "comp_living": 1.417754802446325e-13,
+    "pure_same_frozen": 4.496403249731884e-14,
+    "pure_same_living": 4.0245584642661925e-14
+  },
+  "stiff_cluster_psi_monotonicity": {
+    "comp_frozen_max_up": 2.498001805406602e-16,
+    "comp_frozen_monotone": true,
+    "comp_frozen_psi_drop": -0.03241231266688301,
+    "comp_living_max_up": 2.498001805406602e-16,
+    "comp_living_monotone": true,
+    "comp_living_psi_drop": -0.05355861707041394,
+    "pure_same_frozen_max_up": 3.469446951953614e-17,
+    "pure_same_frozen_monotone": true,
+    "pure_same_frozen_psi_drop": -0.036318586652948445,
+    "pure_same_living_max_up": 2.42861286636753e-16,
+    "pure_same_living_monotone": true,
+    "pure_same_living_psi_drop": -0.05054661415234288
+  },
+  "synthetic_se3_and_disulfide": {
+    "matched_pairs": [
+      [
+        0,
+        6,
+        0.6411927812011816
+      ]
+    ],
+    "max_fp_residual": 0.0,
+    "max_se3_coord_err_ang": 1.3203721447146771e-14,
+    "monogamous_deg_le_1": true,
+    "n_ss_matched": 1,
+    "ss_preserved_under_se3": true
+  }
+}

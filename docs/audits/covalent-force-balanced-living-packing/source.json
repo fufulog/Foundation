@@ -1,0 +1,90 @@
+{
+  "git": {
+    "branch": "exp/rung31-multiscale-protein-folding",
+    "dirty": false,
+    "head": "53a7878019a2a2276ce07689089a218f83c00d01"
+  },
+  "interfacial_water_scales": {
+    "K_bulk": 1.4742699694568588,
+    "Lambda_w_CP_kcal": 21.141721888595953,
+    "V_bulk": -0.04069736293246001,
+    "V_frozen_surf": 0.06003830875241867,
+    "c_bulk": 0.8333333333333334,
+    "c_surf": 0.625,
+    "dF_surf_frozen_alg_kcal": 2.1297255550226146,
+    "dF_surf_frozen_kcal": 2.129725555022615,
+    "dF_surf_living_kcal": 0.8604123287173234,
+    "frozen_to_living_ratio": 2.4752383060311853,
+    "r_bulk": 6.0,
+    "two_dF_surf_frozen_kcal": 4.25945111004523,
+    "two_dF_surf_living_kcal": 1.7208246574346469
+  },
+  "lean_receipt": {
+    "axioms_file_sha256": "e6061a634177042219bc44ef65847709ba02df27f57971cef27f7feb1efb4c5e",
+    "expected_declarations": 44,
+    "has_sorryAx": false,
+    "has_unsafe_axiom": false,
+    "lean_file_sha256": "d96af59b62dc521327e88cc62c7d460f74d6e11c29d8851994b94db08b0329ef",
+    "n_axiom_declarations": 44,
+    "ok": true
+  },
+  "output_digests": {
+    "block1_isolated_physics.json": "a4055d533374baaf40dfd89a44f78de9dc051449734695e627defa388e28293e",
+    "block2_nonblind_regression.json": "61ebe2f71f542c5b39208bd09797e9489907098328011aa0f2c40e9e8ba8b70a",
+    "block3_blind_packing.json": "c29b00906547f10b078ba06ee2e5e1183017a1bbb793761fee6190ea0f8eec5f",
+    "summary.json": "7fde956cd920c8d4c45a8223a95a2140d4bed5f845628f13596c3a39bfe51f3a"
+  },
+  "pinned_upstream_sha256": {
+    "Tools/CovalentForceBalancedLivingPacking.lean": "d96af59b62dc521327e88cc62c7d460f74d6e11c29d8851994b94db08b0329ef",
+    "docs/audits/amino-chemistry/block1_atoms.json": "7e77e6165660ba1600f8510f43f29b8e934f3f8d2b06680e23d10e4941daa9e6",
+    "docs/audits/amino-chemistry/block3_peptide.json": "c24ff9d58d83c14390170ceacc4e50d9d49572afa56dd8f4c1918f3b057ca70e",
+    "docs/audits/amino-chemistry/block4_amino_acids.json": "c7624da22fd827a7a47f52dafa3145eea4027ea8995fc66332fe17e82a22c223",
+    "docs/audits/coupled-living-gauss-born-polar-lattice/block2_maxstress_tess_split.json": "716f17edcb136b53e76d0a8d92787c20da4b5567921e26dc67056a48f222a83d",
+    "docs/audits/covalent-force-balanced-living-packing/axioms.txt": "e6061a634177042219bc44ef65847709ba02df27f57971cef27f7feb1efb4c5e",
+    "docs/audits/full-energy-continuous-packing-backrub/block3_blind_packing.json": "aaad35c4c462c06f23f1656f9a280271edfc83c95a8b38772ff1ba9e92f04739",
+    "docs/audits/hydration-zero-point/block1_water_rspt.json": "283d7cbed7415f4517caec446c7dc148b8dfab12f93065c374810614a6681c92",
+    "experiments/lattice_physics/data/pdb_stageB2_blind10_xray_v1/MANIFEST.json": "0d4bb00099654bf13a06bded66936ce416daad2ce17f8406584f82ea880327bf",
+    "experiments/lattice_physics/data/pdb_stageB3_blind10_xray_v1/MANIFEST.json": "82a2b66673cfeade7655281de09697533bce5109d935e5e2807746966a6ae03c"
+  },
+  "pre_run_bundle_files": {
+    "Tools/CovalentForceBalancedLivingPacking.lean": "d96af59b62dc521327e88cc62c7d460f74d6e11c29d8851994b94db08b0329ef",
+    "Tools/check_covalent_force_balanced_living_packing.py": "6eb8e751b6e121c2b0f262cb49330739892c79fd026d44de86ce87ab13fbea08",
+    "Tools/covalent_force_balanced_living_packing.py": "49e4883cdb8e3668dc15a0c0ec5dc5dfe55b9100eb7755c85e3d27fff15e7793",
+    "Tools/test_covalent_force_balanced_living_packing.py": "9e605680ea115b65a4d7acf707d14d4741f7aae1d052446ddd6596f614d4b967",
+    "docs/audits/covalent-force-balanced-living-packing/axioms.txt": "e6061a634177042219bc44ef65847709ba02df27f57971cef27f7feb1efb4c5e",
+    "docs/audits/covalent-force-balanced-living-packing/protocol.md": "31095e39ff7c96c5e11e6a4358bcd1907ae1b9c3753725f57b985ab52a3d6d0f",
+    "experiments/lattice_physics/data/pdb_stageB3_blind10_xray_v1/MANIFEST.json": "82a2b66673cfeade7655281de09697533bce5109d935e5e2807746966a6ae03c"
+  },
+  "pre_run_bundle_sha256": "3331baa529f3fb33b18ea22884c612fe0a00b1017c64cd4aeaa00f6f460a2146",
+  "schema": "rung31_stageB3_source_v1_1",
+  "ss_morse_params": {
+    "frozen": {
+      "a_ss_morse_ang_inv": 1.595434780038918,
+      "d_ss_morse_kcal": 22.284621250295864,
+      "r_ss_eq_ang": 2.2113877823847843
+    },
+    "living": {
+      "a_ss_morse_ang_inv": 1.5954347797892203,
+      "d_ss_morse_kcal": 22.284621250295864,
+      "r_ss_eq_ang": 2.2113877823847843
+    }
+  },
+  "trans_nma_bb_sigma_el": {
+    "frozen": {
+      "C": -0.027900237713201003,
+      "CA": -0.01717367449573251,
+      "N": -0.050644847411944076,
+      "O": -0.0903239285274574,
+      "dG_N_ref": 1.2339538613667824,
+      "dG_O_ref": 4.270075596854301
+    },
+    "living": {
+      "C": -0.027900237713224942,
+      "CA": -0.01717367449575652,
+      "N": -0.05064484741199837,
+      "O": -0.09032392852756657,
+      "dG_N_ref": 1.2339538613668484,
+      "dG_O_ref": 4.2700755968535855
+    }
+  }
+}
